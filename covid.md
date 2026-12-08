@@ -1,3 +1,7 @@
+[Home](index.html) | [About](about.html) | [Resume](resume.html) |
+[Covid-19](covid.html) | [Kilauea](kilauea.html) |
+[Lake District](lake_district.html) | [Wildfires](wildfires.html)
+
 ## Disease Mapping: Covid-19 Rates and Population Density
 This a short video of the interactive swipe map initially showing Covid-19 rates then the population density at the time.
 
