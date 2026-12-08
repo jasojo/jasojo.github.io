@@ -2,6 +2,8 @@
 [Covid-19](covid.html) | [Kilauea](kilauea.html) |
 [Lake District](lake_district.html) | [Wildfires](wildfires.html)
 
+---
+
 ## 2018 Kilauea Volcanic Eruption: Before and After
 In this short video, I display image mapping layers from beginning to end highlighting the before and aftermath of Kilauea's eruption.
 
