@@ -9,7 +9,7 @@
 
 ![Description of the map for screen readers]
 
-<video width="" height="" controls loop="" muted="" autoplay="">
+<video width="640" height="360" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Lake_District_Fells.mov" />
 </video>
 
