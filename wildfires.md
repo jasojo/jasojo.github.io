@@ -3,3 +3,39 @@
 [Lake District](lake_district.html) | [Wildfires](wildfires.html)
 
 ---
+
+# US Wildfires Dashboard
+**Tools:** [ArcGIS Online]
+**Completed:** [November 2026]
+
+![Description of the map for screen readers]
+
+<video width="750" height="600" controls loop="" muted="" autoplay="">
+    <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/US_Wildfires_Dashboard.mov" />
+</video>
+
+
+*Interactive version, live as of [November 2026]: [https://www.arcgis.com/apps/dashboards/692174da91d345b9ac1ce72c626dbaa2](https://www.arcgis.com/apps/dashboards/692174da91d345b9ac1ce72c626dbaa2)*
+
+## The question
+[What geographic question does this map answer?]
+
+## Data
+[Dataset, publisher, year, where you got it.]
+
+## Method
+[Three to five sentences. Name the tools and the order you used
+them in. Someone with ArcGIS Pro open should be able to follow this.]
+
+## A design choice I made and why
+[One specific decision and the reason behind it.]
+
+## A limitation of this map
+[What this map cannot tell the reader. Every map has one.]
+## What I would do differently
+[One thing. Better data, a different method, a question you would
+ask instead. This is not an apology, it is what revision looks like.]
+
+---
+
+[Back to all projects](index.html)
