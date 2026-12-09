@@ -7,7 +7,7 @@
 ## Disease Mapping: Covid-19 Rates and Population Density
 This a short video of the interactive swipe map initially showing Covid-19 rates then the population density at the time.
 
-<video width="" height="" controls loop="" muted="" autoplay="">
+<video width="10" height="10" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Swipe_App_Disease_Mapping.mp4" />
 </video>
 
