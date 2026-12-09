@@ -3,3 +3,7 @@
 [Lake District](lake_district.html) | [Wildfires](wildfires.html)
 
 ---
+
+<video width="" height="" controls loop="" muted="" autoplay="">
+    <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Lake_District_Fells.mov" />
+</video>
