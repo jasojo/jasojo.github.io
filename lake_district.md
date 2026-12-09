@@ -4,6 +4,6 @@
 
 ---
 
-<video width="" height="" controls loop="" muted="" autoplay="">
+<video width="10" height="10" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Lake_District_Fells.mov" />
 </video>
