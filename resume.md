@@ -8,6 +8,7 @@
 ---
 ## Contact 
 ---
+**Location:** Riverside, CA
 **Email:** josh.sojo@gmail.com
 
 ## Education
