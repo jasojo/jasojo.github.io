@@ -14,7 +14,7 @@ This is short video displaying a dashboard of active wildfires in the United Sta
 <video width="750" height="600" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/US_Wildfires_Dashboard.mov" />
 </video>
-*Interactive version, live as of [November 2026]: [https://www.arcgis.com/apps/dashboards/692174da91d345b9ac1ce72c626dbaa2](https://www.arcgis.com/apps/dashboards/692174da91d345b9ac1ce72c626dbaa2)*
+*Interactive version, live as of [November 2026]: [US Wildfires Dashboard](https://www.arcgis.com/apps/dashboards/692174da91d345b9ac1ce72c626dbaa2)*
 
 ## The Question
 This map answers the geographic question of location by displaying active wildfires only in the United States.
