@@ -20,7 +20,12 @@ This is short video displaying a dashboard of active wildfires in the United Sta
 This map answers the geographic question of location by displaying active wildfires only in the United States.
 
 ## Data
-[Dataset, publisher, year, where you got it.]
+
+**USA Current Wildfires**
+Source: US Department of the Interior, Office of Wildland Fire. Wildfire points are sourced from Integrated Reporting of Wildland-Fire Information (IRWIN) and perimeters from National Interagency Fire Center (NIFC).
+
+Data is updated daily and was publicly accessible through ArcGIS Online
+
 
 ## Method
 [Three to five sentences. Name the tools and the order you used
