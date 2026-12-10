@@ -18,7 +18,7 @@ This a short video of the interactive swipe map initially showing Covid-19 rates
 
 ## The Question
 
-This map answers the geographic location of Covid-19's spread and effect of the five boroughs in New York 
+This map answers the geographic location of Covid-19's spread and effect of the five boroughs in New York. 
 
 ## Data
 
