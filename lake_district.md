@@ -13,7 +13,7 @@ In this short video, a map of Lake District in England is shown with all of the 
 <video width="750" height="600" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Lake_District_Fells.mov" />
 </video>
-*Interactive version, live as of [November 2026]: [https://storymaps.arcgis.com/stories/b503713a86944b3a84f43f1384a1ab7e](https://storymaps.arcgis.com/stories/b503713a86944b3a84f43f1384a1ab7e)*
+*Interactive version, live as of [November 2026]: [Lake District Fells](https://storymaps.arcgis.com/stories/b503713a86944b3a84f43f1384a1ab7e)*
 
 ## The Question
 
@@ -37,8 +37,8 @@ Contains OS data © Crown Copyright and database right 2024.
 GB Light Grey, GB Hillshade, and GB Cartographic: Contains OS data © Crown Copyright and database right 2023 Contains data from OS Zoomstack.
 
 ## Method
-[Three to five sentences. Name the tools and the order you used
-them in. Someone with ArcGIS Pro open should be able to follow this.]
+
+A .csv (comma-separated values) file was provided and added to this project to help obtain attributes of the fells in Lake District. Under project directions we molded the data into triangles to represent the fells and shaded these triangles from light to dark green to represent height and prominence all from data obtained from .csv file. A boundary layer was used to isolate the National Parks from one another and to focus the fells data specific to Lake District. Layers related to river and roads in the park were added as well but the cartographic layer was included to help visitors imagine the terrain they could encounter while planning a hike.
 
 ## A design choice I made and why
 Through provided direction, the design choice to illustrate the fells through varying shades of green triangles was used. The shades of green triangles range from light to dark to represent the heights of the fells from lowest to highest respectively.
