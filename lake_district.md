@@ -21,19 +21,24 @@ The map answers the geographic location of all the fells by height within Lake D
 
 ## Data
 
-*Fells*
+**Fells**
+
 Adapted from  The Database of British and Irish Hills  v18.
 
-*National Parks* 
+**National Parks**
+
 © Natural England copyright. Contains Ordnance Survey data © Crown copyright and database right 2024.
  
-*Lakes*
+**Lakes**
+
 This resource is made available under the OpenGovernment Licence v3 (OGL) © Contains data supplied by UK Centre for Ecology &Hydrology. © Contains Ordnance Survey Data. Acknowledgement: Taylor, P.J. (2021). Spatialinventory of UK waterbodies. NERC EDS Environmental Information Data Centre(Dataset). https://doi.org/10.5285/b6b92ce3-dcd7-4f0b-8e43-e937ddf1d4eb.
  
-*Rivers*
+**Rivers**
+
 Contains OS data © Crown Copyright and database right 2024.
 
-*Basemap*
+**Basemap**
+
 GB Light Grey, GB Hillshade, and GB Cartographic: Contains OS data © Crown Copyright and database right 2023 Contains data from OS Zoomstack.
 
 ## Method
