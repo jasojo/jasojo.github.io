@@ -14,7 +14,7 @@ In this short video, I display image mapping layers from beginning to end highli
 <video width="" height="" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Kilauea_Before_and_After.mp4" />
 </video>
-*Interactive version, live as of September 2026: [2018 Kilauea Volcanic Eruption](https://storymaps.arcgis.com/stories/2aab92b1e35f425c869feba44bdfa654)
+*Interactive version, live as of September 2026: [2018 Kilauea Volcanic Eruption](https://storymaps.arcgis.com/stories/2aab92b1e35f425c869feba44bdfa654)*
 
 ## The Question
 
