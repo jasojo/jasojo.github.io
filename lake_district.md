@@ -8,7 +8,7 @@
 
 **Completed:** November 2026
 
-In this short video, a map of Lake District in England is shown with all of the fells(known as mountains in the United States) in the National Park.
+In this short video, a map is shown with all of the fells (also known as mountains) of Lake District a National Park of England.
 
 <video width="750" height="600" controls loop="" muted="" autoplay="">
     <source src="https://github.com/jasojo/jasojo.github.io/raw/refs/heads/main/images/Lake_District_Fells.mov" />
